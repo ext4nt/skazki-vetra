@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Сказки ветра</title>
+<meta property="og:title" content="Сказки ветра">
+<meta property="og:description" content="Визуальная новелла. Прошло всего семь лет.">
+<meta property="og:image" content="https://ext4nt.github.io/skazki-vetra/assets/cg/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="bg"><img class="layer" alt=""><img class="layer" alt=""></div>
+  <div id="sprites"></div>
+  <div id="cg"><img alt=""></div>
+
+  <div id="chat" hidden><div class="chat-window"><div class="chat-head">Чат «Где Сказки ветра?»</div><div class="chat-body"></div></div></div>
+
+  <div id="box" hidden>
+    <div id="name"></div>
+    <div id="text"></div>
+    <div id="next">▼</div>
+  </div>
+
+  <div id="choices" hidden></div>
+
+  <div id="hud" hidden>
+    <button id="btn-sound" title="Звук">🔊</button>
+    <button id="btn-menu" title="Меню">☰</button>
+  </div>
+
+  <div id="title" class="screen">
+    <div class="title-wrap">
+      <h1>Сказки ветра</h1>
+      <p class="sub">визуальная новелла</p>
+      <button id="btn-start">Начать</button>
+      <button id="btn-continue" hidden>Продолжить</button>
+      <p class="endings" id="endings"></p>
+      <p class="dedication">Для Krolebelka. Прошло всего семь лет.</p>
+    </div>
+  </div>
+
+  <div id="ending" class="screen" hidden>
+    <div class="title-wrap">
+      <p class="sub">конец</p>
+      <h2 id="ending-name"></h2>
+      <p class="endings" id="ending-count"></p>
+      <div class="credits">
+        <p><b>Сценарий:</b> Krolebelka (идея, 7 лет назад)</p>
+        <p><b>Музыка:</b> Рика Кадзэмия (в наших сердцах)</p>
+        <p><b>Редактура:</b> Сая Ниикура</p>
+        <p><b>Дедлайн:</b> Мики Маруока</p>
+        <p><b>Главный вопрос («где Сказки ветра?»):</b> Илья</p>
+      </div>
+      <button id="btn-again">В меню</button>
+    </div>
+  </div>
+</div>
+<script src="story.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>
